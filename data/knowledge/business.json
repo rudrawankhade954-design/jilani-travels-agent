@@ -1,0 +1,376 @@
+{
+  "name": "Jilani International Tours & Travels",
+  "website": "https://www.jilanitravel.in",
+  "website_status": "Official website reviewed for this demo build. Package names, listed starting prices, inclusions, terms and contact details are website listings only. Live seat, room and visa availability, final quotes and booking confirmations must be confirmed directly with Jilani International Tours & Travels.",
+  "facts": [
+    {
+      "key": "identity",
+      "value": "Jilani International Tours & Travels is a full-service travel agency in Sewri West, Mumbai, established in 2013 and specialising in Umrah tour packages, Haj tours, Ziyarat tours and holiday packages.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage introduction and About Us page.",
+      "source_url": "https://www.jilanitravel.in/about-us.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The business describes itself this way; confirm current services directly with Jilani."
+    },
+    {
+      "key": "about",
+      "value": "The About Us page says the agency is an individual sole proprietorship established in 2013, owned and managed by Sherkhan Chisty Kalandari Warsi, and that the team has a combined management practice of over two decades in travel. It also says the agency has served 1100+ pilgrims and zaireens from across India in the last five years.",
+      "confidence": "verified_on_official_website",
+      "note": "About Us page, including the ownership table and the package page introduction.",
+      "source_url": "https://www.jilanitravel.in/about-us.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "These are the business's own descriptions, not independently verified claims."
+    },
+    {
+      "key": "location",
+      "value": "Jilani International Tours & Travels, Shop No. K 155, Near BDD Chawl No. 13, Opposite Sewri Railway Station, Near Rabbani Masjid, Sewri West, Mumbai Harbour, Mumbai, Maharashtra 400015.",
+      "confidence": "verified_on_official_website",
+      "note": "Address shown on the Contact Us page, the footer and the website's structured data.",
+      "source_url": "https://www.jilanitravel.in/contact-us.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Confirm the shop timing and entry details before visiting."
+    },
+    {
+      "key": "phone",
+      "value": "+91 84510 11982",
+      "confidence": "verified_on_official_website",
+      "note": "Telephone number published in the website's structured data on the homepage.",
+      "source_url": "https://www.jilanitravel.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "phone_alt",
+      "value": "+91 91678 44688",
+      "confidence": "verified_on_official_website",
+      "note": "Number used by the website's own WhatsApp chat button.",
+      "source_url": "https://www.jilanitravel.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype is not connected to WhatsApp and cannot send messages."
+    },
+    {
+      "key": "whatsapp",
+      "value": "https://wa.me/919167844688",
+      "confidence": "verified_on_official_website",
+      "note": "WhatsApp link behind the website's 'WhatsApp Us' and 'Click Here to Chat' buttons.",
+      "source_url": "https://www.jilanitravel.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype is not connected to WhatsApp and cannot send messages."
+    },
+    {
+      "key": "email",
+      "value": "jilanitt2018@gmail.com",
+      "confidence": "verified_on_official_website",
+      "note": "Email address shown in the site header, footer and Contact Us page.",
+      "source_url": "https://www.jilanitravel.in/contact-us.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot send email."
+    },
+    {
+      "key": "instagram",
+      "value": "https://www.instagram.com/jilanitravel/",
+      "confidence": "verified_on_official_website",
+      "note": "Instagram link in the website header and footer.",
+      "source_url": "https://www.jilanitravel.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot access or post to Instagram."
+    },
+    {
+      "key": "hours",
+      "value": "The reviewed website pages do not publish office opening hours. The Flight Booking page says the agency provides round-the-clock service support.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage, Contact Us and Flight Booking pages reviewed; no office hours listed.",
+      "source_url": "https://www.jilanitravel.in/flight-booking.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Confirm current office hours on phone or WhatsApp before visiting the Sewri shop."
+    },
+    {
+      "key": "services",
+      "value": "Umrah tour packages, Haj tours, Ziyarat tours, holiday and sightseeing packages, air ticket booking, hotel booking, railway ticket booking, passport and visa services, travel insurance, car and coach rental, and tour operator services.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage Services We Offer section and the site navigation.",
+      "source_url": "https://www.jilanitravel.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Exact inclusions, availability and current pricing must be confirmed directly with Jilani."
+    },
+    {
+      "key": "umrah",
+      "value": "The website lists six Umrah packages: 15, 20 and 30 day options departing from Mumbai, and 15, 20 and 30 day best-economy options departing from cities across India. The 15 day packages include 7 nights in Makkah and 7 nights in Madina; the 20 day packages 10 and 10; the 30 day packages 15 and 15. Hotels are described as about 800 metres from Haram in Makkah with a free 24x7 shuttle, and about 300 metres from Haram in Madina.",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages listing and the individual Umrah package pages.",
+      "source_url": "https://www.jilanitravel.in/tour-packages.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Hotel distances and inclusions are website descriptions; confirm the current hotel and itinerary with Jilani."
+    },
+    {
+      "key": "umrah_inclusions",
+      "value": "The Umrah package pages list Umrah visa, travel insurance, return air tickets, 7, 10 or 15 nights each in Makkah and Madina, buffet breakfast, lunch and dinner, Jeddah airport transfers, Makkah to Madina transfer, local Ziyarat tours in both cities, hotel laundry, a tour guide and pilgrim support, an Umrah kit with 2 bags, and 5 litres of Zamzam water. Exclusions listed are room service, personal transfers, shopping and personal expenses, eateries during bus transfers, and anything not in the inclusions.",
+      "confidence": "verified_on_official_website",
+      "note": "Inclusions and Exclusions sections of the 15 day Umrah package page.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/15-days-umrah-package-from-mumbai.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Inclusions can change by departure date; ask Jilani for the current package sheet."
+    },
+    {
+      "key": "haj",
+      "value": "The website says Jilani International specialises in Haj Tours, but the reviewed pages do not publish a Haj package, itinerary or price.",
+      "confidence": "verified_on_official_website",
+      "note": "About Us and homepage describe Haj Tours as a specialisation; no Haj package page was found.",
+      "source_url": "https://www.jilanitravel.in/about-us.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Haj package details and prices must be confirmed directly with Jilani."
+    },
+    {
+      "key": "ziyarat",
+      "value": "Ziyarat tours are included in the Umrah packages and the agency also lists Ziyarat tours as a specialisation. The Makkah Ziyarat covers places such as Arafaat, Mina, Muzdalifa, Jabal-e-Noor, Jabal-e-Soor and Jannat-ul-Mala; the Madina Ziyarat covers Masjid-e-Quba, Masjid-e-Qiblatain, Saba Masjid and Jabal-e-Uhud.",
+      "confidence": "verified_on_official_website",
+      "note": "Umrah package itinerary, day 3 and day 11.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/15-days-umrah-package-from-mumbai.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The exact Ziyarat list depends on the package and group schedule; confirm with Jilani."
+    },
+    {
+      "key": "flights",
+      "value": "The agency books domestic and international flights for business and leisure travellers and says it provides round-the-clock service support. Umrah packages already include return air tickets.",
+      "confidence": "verified_on_official_website",
+      "note": "Flight Booking page.",
+      "source_url": "https://www.jilanitravel.in/flight-booking.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Fares and seat availability are quoted on enquiry; this prototype cannot check them."
+    },
+    {
+      "key": "hotels",
+      "value": "The agency offers hotel booking, and the Umrah packages include hotel stays in Makkah and Madina close to the Haram.",
+      "confidence": "verified_on_official_website",
+      "note": "Hotel Booking page and Umrah package inclusions.",
+      "source_url": "https://www.jilanitravel.in/hotel-booking.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Room availability and rates are confirmed on enquiry; this prototype cannot check them."
+    },
+    {
+      "key": "railway",
+      "value": "The agency provides railway ticket booking for passengers across Maharashtra and India.",
+      "confidence": "verified_on_official_website",
+      "note": "Railway Ticket Booking page.",
+      "source_url": "https://www.jilanitravel.in/railway-ticket-booking.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Train availability and fares are confirmed on enquiry; this prototype cannot check them."
+    },
+    {
+      "key": "visa",
+      "value": "The agency handles passport and visa services, including Umrah visa, and says it arranges visas for countries across the world. The enquiry form offers passport only, visa only, or both.",
+      "confidence": "verified_on_official_website",
+      "note": "Passport & Visa Services page, About Us page and Umrah package inclusions.",
+      "source_url": "https://www.jilanitravel.in/passport-visa-services.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Visa eligibility, documents and approval are decided by the authorities; this prototype cannot apply for or confirm a visa."
+    },
+    {
+      "key": "insurance",
+      "value": "The agency offers travel insurance services, and Umrah travel insurance is included in the Umrah packages.",
+      "confidence": "verified_on_official_website",
+      "note": "Travel Insurance Services page and Umrah package inclusions.",
+      "source_url": "https://www.jilanitravel.in/travel-insurance-services.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Cover, exclusions and claims are set by the insurer; confirm the current policy with Jilani."
+    },
+    {
+      "key": "car_rental",
+      "value": "The agency offers car and coach rental, including transfers used in the Umrah packages.",
+      "confidence": "verified_on_official_website",
+      "note": "Car & Coach Rental page.",
+      "source_url": "https://www.jilanitravel.in/car-coach-rental.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Vehicle availability and rates are confirmed on enquiry; this prototype cannot check them."
+    },
+    {
+      "key": "documents",
+      "value": "For a tour package the Terms and Conditions page requires a passport valid for at least 6 months, 2 white background photographs and a PAN card copy.",
+      "confidence": "verified_on_official_website",
+      "note": "Terms and Conditions page, requirements list.",
+      "source_url": "https://www.jilanitravel.in/terms-and-conditions.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Document requirements can change by destination and date; confirm the current checklist with Jilani."
+    },
+    {
+      "key": "payment",
+      "value": "The Terms and Conditions page asks for a minimum of 50% to book a tour package, with the balance paid 20 days before departure. The individual package pages show a 20% advance of the total booking amount. The two figures differ, so the exact payment schedule must be confirmed with Jilani.",
+      "confidence": "verified_on_official_website",
+      "note": "Terms and Conditions page and the Payments Terms section of the package pages.",
+      "source_url": "https://www.jilanitravel.in/terms-and-conditions.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot take payments, deposits or issue receipts."
+    },
+    {
+      "key": "cancellation",
+      "value": "The Terms and Conditions page says that if tickets, visa or any other tour accommodation is booked and the traveller cancels, the amount is non-refundable. The package pages say a refund is made after deducting a retention amount that varies with the number of days left before the package start date. The two pages differ, so cancellation and refund terms must be confirmed with Jilani.",
+      "confidence": "verified_on_official_website",
+      "note": "Terms and Conditions page and the Cancellation & Refund Policy note on the package pages.",
+      "source_url": "https://www.jilanitravel.in/terms-and-conditions.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot cancel, reschedule or refund anything."
+    },
+    {
+      "key": "booking",
+      "value": "Enquiries go through the website form, phone, email, WhatsApp or the Sewri West shop. The package pages carry an enquiry form and a Book Your Tour button, and the Terms page asks for a minimum 50% payment to book with the balance 20 days before departure.",
+      "confidence": "verified_on_official_website",
+      "note": "Contact Us page, package pages and Terms and Conditions page.",
+      "source_url": "https://www.jilanitravel.in/contact-us.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot check availability, reserve a seat or confirm a booking."
+    },
+    {
+      "key": "pricing",
+      "value": "The website lists Umrah packages from INR 75,000 per person for 14 nights / 15 days up to INR 1,05,000 per person for 29 nights / 30 days. Package pages say the mentioned prices may vary depending upon date of travel, hotel availability, surge pricing and seasonal rush. Flights, hotels, rail tickets, visas, insurance and car rental are quoted on enquiry.",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages listing, Religious & Pilgrimage listing and package detail pages.",
+      "source_url": "https://www.jilanitravel.in/tour-packages.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting prices are not a live quote; Jilani confirms the final amount for your dates."
+    },
+    {
+      "key": "offers",
+      "value": "The package pages invite customers to 'Inquire Now for Best Deals', but the reviewed pages do not publish a discount percentage, offer terms or an end date.",
+      "confidence": "verified_on_official_website",
+      "note": "Package detail pages, under the listed starting price.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/15-days-umrah-package-from-mumbai.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Any current deal must be confirmed directly with Jilani."
+    },
+    {
+      "key": "coverage",
+      "value": "The Umrah packages depart from Mumbai, and the best-economy packages list departure cities across India: Delhi, Mumbai, Ahmedabad, Kolkata, Chennai, Surat, Hyderabad, Bengaluru, Bhopal, Lucknow, Jaipur, Pune, Kanpur, Nagpur and Patna.",
+      "confidence": "verified_on_official_website",
+      "note": "Umrah package pages, departure cities line.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/15-days-best-economy-umrah-package-from-india.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Departure cities and flight routing are confirmed for each booking."
+    }
+  ],
+  "packages": [
+    {
+      "label": "15 Days Umrah Package From Mumbai",
+      "includes": "14 nights / 15 days, 7 nights in Makkah and 7 nights in Madina, Umrah visa, travel insurance, return air tickets from Mumbai, buffet breakfast, lunch and dinner, Jeddah airport and intercity transfers, Makkah and Madina Ziyarat, hotel laundry, tour guide, Umrah kit with 2 bags and 5 litres of Zamzam water",
+      "where": "Makkah and Madina, Saudi Arabia; departure from Mumbai",
+      "price": "INR 75,000 per person, website listing subject to travel date, hotel availability and seasonal rush",
+      "confidence": "verified_on_official_website",
+      "note": "Listed as the 14 Nights / 15 Days Umrah package from Mumbai.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/15-days-umrah-package-from-mumbai.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting price only. Confirm the current price, hotel, flight and availability with Jilani."
+    },
+    {
+      "label": "15 Days Best Economy Umrah Package From India",
+      "includes": "14 nights / 15 days, 7 nights in Makkah and 7 nights in Madina, Umrah visa, travel insurance, return air tickets from your departure city, buffet meals, transfers and Ziyarat, laundry, guide, Umrah kit and 5 litres of Zamzam water",
+      "where": "Jeddah, Makkah and Madina; departure from cities across India",
+      "price": "INR 79,000 per person, website listing subject to travel date, hotel availability and seasonal rush",
+      "confidence": "verified_on_official_website",
+      "note": "Listed as the 14 Nights / 15 Days best economy package from India.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/15-days-best-economy-umrah-package-from-india.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting price only. Confirm the current price, departure city and availability with Jilani."
+    },
+    {
+      "label": "20 Days Economy Umrah Package From Mumbai",
+      "includes": "19 nights / 20 days, 10 nights in Makkah and 10 nights in Madina, Umrah visa, travel insurance, return air tickets, buffet meals, transfers and Ziyarat, laundry, guide, Umrah kit and Zamzam water",
+      "where": "Jeddah, Makkah and Madina; departure from Mumbai",
+      "price": "INR 85,000 per person, website listing subject to travel date, hotel availability and seasonal rush",
+      "confidence": "verified_on_official_website",
+      "note": "Listed as the 19 Nights / 20 Days economy Umrah package from Mumbai.",
+      "source_url": "https://www.jilanitravel.in/tour-packages.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting price only. Confirm the current price, hotel and availability with Jilani."
+    },
+    {
+      "label": "20 Days Best Economy Umrah Package From India",
+      "includes": "19 nights / 20 days, 10 nights in Makkah and 10 nights in Madina, Umrah visa, travel insurance, return air tickets, buffet meals, transfers and Ziyarat, laundry, guide, Umrah kit and Zamzam water",
+      "where": "Jeddah, Makkah and Madina; departure from cities across India",
+      "price": "INR 89,000 per person, website listing subject to travel date, hotel availability and seasonal rush",
+      "confidence": "verified_on_official_website",
+      "note": "Listed as the 19 Nights / 20 Days best economy package from India.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/20-days-best-economy-umrah-package-from-india.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting price only. Confirm the current price, departure city and availability with Jilani."
+    },
+    {
+      "label": "30 Days Economy Umrah Package From Mumbai",
+      "includes": "29 nights / 30 days, 15 nights in Makkah and 15 nights in Madina, Umrah visa, travel insurance, return air tickets, buffet meals, transfers and Ziyarat, laundry, guide, Umrah kit and Zamzam water",
+      "where": "Jeddah, Makkah and Madina; departure from Mumbai",
+      "price": "INR 99,000 per person, website listing subject to travel date, hotel availability and seasonal rush",
+      "confidence": "verified_on_official_website",
+      "note": "Listed as the 29 Nights / 30 Days economy Umrah package from Mumbai.",
+      "source_url": "https://www.jilanitravel.in/tour-packages.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting price only. Confirm the current price, hotel and availability with Jilani."
+    },
+    {
+      "label": "30 Days Best Economy Umrah Package From India",
+      "includes": "29 nights / 30 days, 15 nights in Makkah and 15 nights in Madina, Umrah visa, travel insurance, return air tickets, buffet meals, transfers and Ziyarat, laundry, guide, Umrah kit and Zamzam water",
+      "where": "Jeddah, Makkah and Madina; departure from cities across India",
+      "price": "INR 1,05,000 per person, website listing subject to travel date, hotel availability and seasonal rush",
+      "confidence": "verified_on_official_website",
+      "note": "Listed as the 29 Nights / 30 Days best economy package from India.",
+      "source_url": "https://www.jilanitravel.in/holiday-packages/30-days-best-economy-umrah-package-from-india.htm",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Listed starting price only. Confirm the current price, departure city and availability with Jilani."
+    }
+  ],
+  "promotions": [],
+  "unknown_topics": [
+    "live seat, flight, hotel room and package availability",
+    "the final price for specific travel dates, room category or group size",
+    "Haj package details, itinerary and price",
+    "Iraq, Karbala and Baghdad tour packages named in the homepage banner",
+    "visa approval, visa processing time or documents beyond the published checklist",
+    "payment methods, deposit amounts, instalments or receipts",
+    "cancellation, rescheduling and refund outcomes for a specific booking",
+    "discount percentages, deal terms or end dates",
+    "hotel names, star ratings and exact room sharing arrangements",
+    "flight numbers, airlines, layovers and baggage allowances",
+    "office opening hours",
+    "staff names or qualifications beyond the published owner and team description",
+    "any contact details other than the published phone, WhatsApp, email and Instagram",
+    "human handoff, callbacks or transfers",
+    "price",
+    "availability",
+    "refund",
+    "payment",
+    "policy",
+    "offers",
+    "handoff",
+    "visa"
+  ]
+}

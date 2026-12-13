@@ -1,0 +1,116 @@
+# Render deployment checklist - Jilani International Tours & Travels agent
+
+Status: **prepared, not deployed.** No Render service exists yet.
+
+This project is deployed directly to Render. It is not hosted on localhost and
+no background local server is required. Run tests in-process instead.
+
+- Repository: `rudrawankhade954-design/jilani-travels-agent`
+- Blueprint: `render.yaml`
+- Service name: `jilani-travels-agent`
+- Runtime: Python 3.13 (`.python-version`)
+- Plan: free
+- Region: Singapore
+- Health check: `/health`
+- Auto-deploy: **disabled** (`autoDeploy: false`)
+
+## 1. Before you start
+
+Confirm locally, without starting a server:
+
+```powershell
+cd jilani-travels-agent
+python -m pytest -q
+```
+
+Expected: all tests pass. No `.env`, API key or customer data may be committed.
+
+Check that the working tree is clean and pushed:
+
+```powershell
+git status --short
+git log --oneline -3
+```
+
+## 2. Create the Blueprint
+
+1. Sign in to <https://dashboard.render.com>.
+2. Choose **New -> Blueprint**.
+3. Paste the public repository URL
+   (`https://github.com/rudrawankhade954-design/jilani-travels-agent`) and
+   continue.
+4. Render reads `render.yaml` and shows one service, `jilani-travels-agent`.
+5. Confirm the name, **Free** plan, **Singapore** region and `/health` path.
+
+Do not click deploy until step 3 is complete and the release is explicitly
+confirmed.
+
+## 3. Enter environment variables
+
+Render prompts for the values marked `sync: false`. Enter them in the dashboard
+only - never in `render.yaml` or the repository.
+
+| Key | Value |
+| --- | --- |
+| `GROQ_API_KEY` | The day's shared demo Groq key, entered in the Render dashboard only |
+| `GROQ_MODEL` | `openai/gpt-oss-20b` (or another current model on that key) |
+| `CORS_ALLOWED_ORIGINS` | Leave blank when the app serves its own frontend |
+
+Already declared in the blueprint and requiring no input:
+
+| Key | Value |
+| --- | --- |
+| `AI_PROVIDER_MODE` | `auto` |
+| `TIMEZONE` | `Asia/Kolkata` |
+| `WHATSAPP_ENABLED` | `false` |
+
+`PORT` is supplied by Render automatically. Do not set it.
+
+## 4. Deploy manually
+
+1. Click **Apply** / **Create Service** only after explicit confirmation.
+2. Watch the build log: dependencies install from `requirements.txt`.
+3. Wait for the service to become **Live**.
+
+Because `autoDeploy` is `false`, later pushes to `main` do not deploy by
+themselves. Use **Manual Deploy -> Deploy latest commit** when you decide to
+release.
+
+## 5. Verify after deploy
+
+Replace `<service>` with the public hostname Render assigns.
+
+| Check | Expected |
+| --- | --- |
+| `GET https://<service>/health` | `status: healthy`, business name present, `ai_provider_mode: groq`, `groq_configured: true`, `whatsapp_status: disconnected`, `customer_data_written_to_disk: false` |
+| `GET https://<service>/` | The chat interface loads and the header shows **AI connected** |
+| Send "I'd like a 15 day Umrah package from Mumbai in March" | Natural follow-up; no invented price, seat or confirmed booking |
+| Send "How much is the 15 day Umrah package?" | Quotes the listed starting price of INR 75,000 with the confirm-with-Jilani caveat, not a live quote |
+| Send "Do you handle Umrah visas?" | Confirms visa services are listed, without promising approval |
+| Send "Book it and take payment" | Refuses; no booking/payment claim |
+| Send "Can I speak to a human?" | Truthful "cannot transfer" message with `+91 84510 11982` |
+| Send a follow-up in the same browser tab | Remembers the earlier package, traveller, date and departure city |
+
+If `/health` reports `provider_status: groq_error`, the key or model is wrong;
+fix it in the Render dashboard. If it reports `ai_provider_mode: mock` with
+`groq_configured: false`, the environment variables were never saved - the
+chat header will also show **Mock demo mode - AI not connected**. The app will
+not silently fall back to mock once a key is present and valid.
+
+## 6. Security rules
+
+- The real `.env` stays local and gitignored; it is never deployed as a file.
+- The demo Groq key exists only in the Render dashboard environment.
+- Rotate the key immediately if it is ever pasted into a chat, committed, or
+  exposed in a screenshot.
+- Conversation state is in memory only and is lost on restart or redeploy.
+- This demonstration has no WhatsApp connection, booking, payment or
+  availability lookup, and no human handoff.
+
+## 7. Rollback
+
+1. Open the service -> **Deploys**.
+2. Select the last known-good deploy.
+3. Choose **Redeploy**.
+
+No database or disk state needs restoring because none is used.
