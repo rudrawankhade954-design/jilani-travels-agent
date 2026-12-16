@@ -166,7 +166,7 @@ class MockAIProvider(AIProvider):
 
         if intent == "greeting":
             return self._with_noted(
-                "Salaam! I'm the AI assistant for Jilani International Tours & "
+                "Hello! I'm the AI assistant for Jilani International Tours & "
                 "Travels. I can help with Umrah, Haj and holiday packages, flights, "
                 "hotels, rail tickets, visa and passport questions. Mock mode; "
                 "WhatsApp is disconnected and no customer data is written to disk. "
@@ -1131,7 +1131,7 @@ class GroqAIProvider(AIProvider):
             "Do not give a full itinerary or long checklist unless the",
             "customer explicitly asks for one. Avoid headings, tables and long",
             "bullet lists in ordinary chat.",
-            "Respond naturally to simple greetings such as 'Hi' or 'Salaam' without",
+            "Respond naturally to simple greetings such as 'Hi' without",
             "a long introduction or a list of every service.",
             "Present Jilani as a potential provider for the package or service the",
             "customer is asking about.",
